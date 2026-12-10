@@ -224,6 +224,8 @@ if __name__ == "__main__":
     ap.add_argument("--t-range", nargs=2, type=float, default=None, help="time window [s]")
     ap.add_argument("--cycles", default=None, help="e.g. 3-10")
     ap.add_argument("--scan", action="store_true", help="constant tape per phase over the ROM band")
+    ap.add_argument("--scan-range", nargs=2, type=float, default=(1.75, 2.25), metavar=("LO", "HI"),
+                    help="tapes of --scan, in steps of 0.05 m (default %(default)s)")
     ap.add_argument("--phase", choices=("out", "in", "both"), default="both")
     ap.add_argument("--out", type=Path, default=HERE / "out")
     a = ap.parse_args()
@@ -243,7 +245,7 @@ if __name__ == "__main__":
 
     if a.scan:
         rows = []
-        for tape in np.round(np.arange(1.75, 2.251, 0.05), 3):
+        for tape in np.round(np.arange(a.scan_range[0], a.scan_range[1] + 0.001, 0.05), 3):
             out = run(df, np.full(len(df), tape), a.z0, label=f"tape {tape}")
             for ph in ("out", "in"):
                 d = out[(out.phase == ph) & out.converged]
