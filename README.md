@@ -6,9 +6,11 @@ examples and are kept out of AWETrim on purpose.
 
 ## AWETrim version
 
-All results in the report were made with AWETrim branch `work/hydra`, commit `b8bb503`
+All results in the report were made with AWETrim branch `work/hydra`, commit `7eeb6c4`
 (<https://github.com/abdullahtcantav/AWETrim/tree/work/hydra>): `develop` at `2bbfdc9` plus the branches of
-AWETrim PRs #71, #74, #75, #76 and #77, merged locally. Once those PRs are in `develop`, `develop` should do.
+AWETrim PRs #71, #74, #75, #76 and #77 and the seed-sizing fix of branch `fix/size-seed-curvature`, merged
+locally (runs before the depower-band extension: `b8bb503`, the same without that fix). Once these are in
+`develop`, `develop` should do.
 
 ## Setup
 
