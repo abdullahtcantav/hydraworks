@@ -17,7 +17,7 @@ AWETrim PRs #71, #74, #75, #76 and #77, merged locally. Once those PRs are in `d
 - Run every script from the AWETrim root with the venv's Python, for example
   `venv/Scripts/python.exe hydraworks/step2_kcu12/run_case.py ...`. Each script's docstring gives its usage.
 - The scripts read the kite folders under `data/` (mainly `data/GENETRIX-HYDRA-14M-KCU12/`, the working model
-  with the KCU at 12.2 m). Those folders are not in this zip. I can send them if needed.
+  with the KCU at 12.2 m). Those folders are not in this repository; ask the TU Delft AWE group.
 - Results go into subfolders of `hydraworks/` (for example `step2_kcu12/runs/`, `figures/`).
 - `figures/style.py` is the plot style from the V3 pilot. Several figure scripts import it.
 
