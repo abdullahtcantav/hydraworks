@@ -1,0 +1,204 @@
+Bridle Table
+
+Filename:		Genetrix Hydra 14m V1.5.2 (Bridle tekenen).sle
+Design name:		Genetrix Hydra 14m V1.5.2 (Bridle tekenen)
+Revision:		1.0
+Designer:		John
+Export Date:		ma 16-11-2026 18:55:17
+
+Towpoint at 20,04% chord
+Towpoint at 60,60% height (4,909m)
+Centre AoA =  3,00
+Tip AoA = 15,00 (twist = +12,00)
+Bridle measurements given in mm
+
+
+Name	3d Length	Scaled Length	Extra	Loops length	Cutting length	Material	Colour	Manufacturer	Sewing	Weight value	Simulation weight (kg)
+
+a1	490	490		200	690		Black			2,5536	6,2197
+a2	475	475		200	675		Black			2,2801	5,0615
+a3	2770	2770		200	2970		Black			1,3656	9,9529
+
+A1	1620	1620		200	1820		Black			5,1072	17,082
+A2	1230	1230		200	1430		Black			4,5602	15,159
+
+AI	1720	1720		200	1920		Black			9,6675	30,593
+
+amain	1130	1130		200	1330		Black			11,033	39,163
+
+b1	550	550		200	750		Black			2,5536	13,085
+b2	520	520		200	720		Black			2,2801	12,291
+
+br1	2450	2450		200	2650		Black			2,5536	3,5652
+br2	1880	1880		200	2080		Black			2,2801	1,8882
+br3	1692	1692		200	1892		Black			1,3656	2,0761
+br4	1100	1100		200	1300		Black			0,047293	1,5869
+
+BR1	1810	1810		200	2010		Black			4,8337	5,3002
+BR2	1190	1190		200	1390		Black			1,4129	3,5395
+
+BRI	90	90		200	290		Black			6,2467	8,3804
+
+
+
+
+Bridle connection list
+Rib	Chord
+
+2	3	a1	A1	AI	amain
+5	3	a2	A2	AI	amain
+8	4	a3	amain
+
+2	30	b1	A1	AI	amain
+5	30	b2	A2	AI	amain
+
+2	95	br1	BR1	BRI
+5	95	br2	BR1	BRI
+8	95	br3	BR2	BRI
+12	97	br4	BR2	BRI
+
+
+
+Canopy checksheet lengths (mm)
+
+Upper skin LE
+ 	Panels	3d
+1	435,9	435,9
+2	436,8	436,8
+3	433,9	433,9
+4	435,0	435,0
+5	437,4	437,4
+6	434,8	434,8
+7	432,4	432,4
+8	432,1	432,1
+9	239,1	239,1
+10	267,0	267,0
+11	338,0	338,0
+12	741,1	741,1
+Total	5063,4	5063,4
+
+TE
+ 	Panels	3d
+1	420,3	420,2
+2	418,3	418,3
+3	414,1	414,1
+4	412,7	412,6
+5	409,5	409,5
+6	421,0	421,0
+7	407,2	407,2
+8	407,3	407,3
+9	196,8	196,8
+10	189,3	189,3
+11	180,3	180,3
+12	207,1	207,1
+Total	4084,0	4083,7
+
+LE closing seam
+1	422,3	422,3
+2	419,6	419,6
+3	415,1	415,1
+4	416,3	416,3
+5	418,8	418,8
+6	418,3	418,3
+7	415,1	415,1
+8	409,5	409,5
+9	217,9	217,9
+10	247,9	247,9
+11	319,4	319,4
+ 12-1	135,2	135,2
+ 12-2	116,8	116,8
+ 12-3	113,1	113,1
+ 12-4	102,5	102,5
+ 12-5	89,6	89,6
+ 12-6	79,7	79,7
+ 12-7	78,8	78,8
+Total	4835,9	4835,9
+
+
+
+Per-rib statistics
+   Rib Nr	 Chord mm	 Height %	Height mm	Design AoA	LE Z mm	Span mm
+        1	2000,55893	  9,00000	180,05030	  2,99602	  0,00000	215,31853
+        2	1996,43911	  9,00000	179,67952	  3,02588	  2,99855	645,95558
+        3	1966,50508	  9,00000	176,98546	  3,24279	 27,73776	1072,64263
+        4	1914,45706	  9,00000	172,30114	  3,61996	 65,54889	1499,32969
+        5	1810,60686	  9,00000	162,95462	  4,37250	122,64782	1926,01674
+        6	1636,90758	  9,00000	147,32168	  5,63121	173,77499	2350,85379
+        7	1527,06524	  9,00000	137,43587	  6,42718	198,00767	2775,69084
+        8	1410,69157	  9,00000	126,96224	  7,27047	232,67497	3200,52790
+        9	1258,08168	  9,00000	113,22735	  8,37636	333,91996	3412,89592
+       10	1048,29601	  9,00000	 94,34664	  9,89656	489,74471	3625,26395
+       11	749,46868	  9,00000	 67,45218	 12,06200	746,32547	3837,63197
+       12	344,02972	  9,64444	 33,17974	 15,00000	1123,69704	4050,00000
+
+
+
+
+Per-rib distances
+   Rib Nr	   Strut?	   X dist	   Y dist	   Z dist	    Chord	Bridles %
+        1		 0,215319	 0,000000	 0,000000	 2,000559			
+        2	Y	 0,643747	 0,043559	 0,002999	 1,996439	 3,750000	30,000000	95,000000
+        3		 1,058280	 0,144672	 0,027738	 1,966505			
+        4		 1,458119	 0,293639	 0,065549	 1,914457			
+        5	Y	 1,831989	 0,499266	 0,122648	 1,810607	 3,800000	30,000000	95,000000
+        6		 2,171109	 0,755165	 0,173775	 1,636908			
+        7		 2,462103	 1,064696	 0,198008	 1,527065			
+        8	Y	 2,700212	 1,416534	 0,232675	 1,410692	 4,050000		95,000000
+        9		 2,793236	 1,607445	 0,333920	 1,258082			
+       10		 2,863923	 1,807703	 0,489745	 1,048296			
+       11		 2,885828	 2,018939	 0,746325	 0,749469	 6,100000		
+       12	Y	 2,859957	 2,229725	 1,123697	 0,344030			
+
+
+
+Flat Area (simple)	13,247	m²
+Flat Area (complete)	13,148	m²
+Nr Panels	23	
+Nr Struts	6	
+Flat Wingspan	8,084	m
+Max Chord	2	m
+Avg Chord (simple)	1,635	m
+Flat AR (simple)	4,953	
+Flat AR (complete)	4,971	
+Projected Area	10,18	m²
+Projected Area Ratio	76,852	%
+Projected Span	5,772	m
+Projected AR	3,272	
+Canopy Height	2,219	m
+Canopy H/W	0,384	
+Side-view area	3,119	m²
+Wingtip Span	5,72	m
+Wingtip TE Span	5,543	m
+Upper sail area	13,361	m²
+Leading edge 3d	8,953	m
+Trailing edge 3d	7,746	m
+ILE Volume	115,589	litres
+Total struts Volume	75,169	litres
+
+Bridle Stats
+Bridle count	32	
+Bridle tabs count	18	
+Bridle 3d length	41,434	m
+Bridle cut length	47,834	m
+Bridle height m	4,909	m
+Bridle height %	60,599	%
+Canopy tip arc height	36,408	%
+Bridle-canopy centre length	5,034	m
+Bridle-canopy tip length	3,196	m
+Bridle-canopy tip percent	63,48	%
+Towpoint separation	2234,954	mm
+Towpoint chord setting	20,041	%
+Bridle frontal area	0,104	m²
+
+Geometric Analysis
+COE towpoint	35,712	%
+
+2d Panel Stats
+TE length	7,748	m
+Sail LE length	9,691	m
+Area Upper skin	14,231	m²
+   No colour	14,231	m²
+Total cutting length	88,827	m
+Total sewing length (estimate)	193,663	m
+Kite weight	1,508	kg
+Inflated weight (8psi)	1,625	kg

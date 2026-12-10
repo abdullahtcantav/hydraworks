@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+flight_data/
+step2_kcu12/runs/
+step5/out/
+adapter_out/
+*.h5
